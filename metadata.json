@@ -1,0 +1,6 @@
+{
+  "name": "Pukka — Verified Electronics Resale & Auction Marketplace",
+  "description": "India's escrow-protected pre-owned electronics marketplace featuring fair-market MRP pricing guardrails, detailed device disclosures, timed auctions, offers, order tracking, and printable 4x6 PDF shipping labels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
